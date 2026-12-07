@@ -1,0 +1,3 @@
+Picture of a woman in her living room
+Negative prompt: Child, minor, underage, shiny skin, smooth skin
+Steps: 30, Sampler: DPM++ 2M Karras, CFG scale: 6, Seed: 1617899504, Size: 364x420, Model hash: fe7578cb5e, Model: realisticVisionV60B1_v60B1VAE, Denoising strength: 0.4, Version: v1.6.0

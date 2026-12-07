@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medium — Original vs Generated — 7 December 2026</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px 20px; background: #141517; color: #e8e8e8;
+         font-family: "Segoe UI", system-ui, sans-serif; }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+  p.sub { margin: 0 0 28px; color: #9a9a9a; font-size: 13px; }
+  a { color: inherit; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(560px, 1fr));
+          gap: 20px; max-width: 1800px; margin: 0 auto; }
+  .card { background: #1d1f22; border: 1px solid #2c2f33; border-radius: 10px; overflow: hidden; }
+  .pair { display: flex; gap: 2px; }
+  .pair figure { margin: 0; flex: 1; min-width: 0; }
+  .pair img { width: 100%; height: auto; display: block; }
+  .pair figcaption { text-align: center; font-size: 12px; padding: 8px 4px;
+    color: #bdbdbd; background: #232527; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pair figcaption b { color: #e8e8e8; font-weight: 600; }
+  .tag { display: inline-block; font-size: 10px; letter-spacing: .06em; text-transform: uppercase;
+         padding: 2px 7px; border-radius: 4px; margin-right: 6px; }
+  .tag.ref { background: #3a3d42; color: #cfcfcf; }
+  .tag.gen { background: #1f4d33; color: #7fd6a4; }
+  details { border-top: 1px solid #2c2f33; padding: 10px 14px; color: #bdbdbd; font-size: 12px; }
+  summary { cursor: pointer; color: #cfcfcf; }
+  pre { margin: 12px 0 8px; white-space: pre-wrap; overflow-wrap: anywhere;
+        color: #bdbdbd; font: 12px/1.55 ui-monospace, Consolas, monospace; }
+  details a { color: #7aa2ff; text-decoration: none; }
+  details a:hover { text-decoration: underline; }
+  @media (max-width: 620px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <h1>Medium — Original vs Generated</h1>
+  <p class="sub">42 matched pairs &middot; generation settings included &middot; 7 December 2026 &middot; click an image for full size</p>
+  <div class="grid" id="grid"></div>
+<script>
+  const entries = [
+    {id:"advisor-holly",refExt:".jpg"}, {id:"advisor-janet",refExt:".jpg"},
+    {id:"advisor-lauren",refExt:".jpg"}, {id:"advisor-lynda",refExt:".png"},
+    {id:"advisor-marlo",refExt:".jpg"}, {id:"advisor-monica",refExt:".jpg"},
+    {id:"advisor-nasta",refExt:".png"}, {id:"advisor-rachel",refExt:".png"},
+    {id:"advisor-sammi",refExt:".jpg"}, {id:"advisor-scarlett",refExt:".jpg"},
+    {id:"advisor-skyler",refExt:".png"}, {id:"ailish",refExt:".png"},
+    {id:"aim-tru",refExt:".png"}, {id:"aiyanna",refExt:".jpg"},
+    {id:"ajarn-lily",refExt:".png"}, {id:"alaria",refExt:".png"},
+    {id:"alaska",refExt:".jpg"}, {id:"alex-angelo",refExt:".png"},
+    {id:"alexander",refExt:".jpg"}, {id:"alexandria",refExt:".jpg"},
+    {id:"ali-m",refExt:".jpg"}, {id:"alise",refExt:".png"},
+    {id:"alita-dsouza",refExt:".jpg"}, {id:"all-knowing-for-you",refExt:".jpg"},
+    {id:"allyson-wolfmoon",refExt:".png"}, {id:"althea-rose",refExt:".png"},
+    {id:"amanda-rose",refExt:".png"}, {id:"amber-psychic",refExt:".jpg"},
+    {id:"amrit",refExt:".jpg"}, {id:"amy-the-mystic",refExt:".png"},
+    {id:"amythest-moon",refExt:".png"}, {id:"ana-f-psychic-medium",refExt:".png"},
+    {id:"ana-m",refExt:".png"}, {id:"ana-nova",refExt:".png"},
+    {id:"anamchara",refExt:".jpg"}, {id:"anaya-soul",refExt:".png"},
+    {id:"andie",refExt:".jpg"}, {id:"andre-spirit",refExt:".png"},
+    {id:"andrew-spiritual-medium",refExt:".jpg"},
+    {id:"angel-intuitive-rosie",refExt:".jpg"}, {id:"angel-reader",refExt:".jpg"},
+    {id:"angelina-love-life-specialist",refExt:".png"}
+  ];
+  const grid = document.getElementById('grid');
+  for (const {id, refExt} of entries) {
+    const ref = `images/ref_${id}${refExt}`;
+    const gen = `images/gen_${id}.png`;
+    const text = `text/${id}.txt`;
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = `
+      <div class="pair">
+        <figure>
+          <a href="${ref}" target="_blank" rel="noopener"><img src="${ref}" alt="original ${id}" loading="lazy"></a>
+          <figcaption><span class="tag ref">Original</span><b>${id}</b></figcaption>
+        </figure>
+        <figure>
+          <a href="${gen}" target="_blank" rel="noopener"><img src="${gen}" alt="generated ${id}" loading="lazy"></a>
+          <figcaption><span class="tag gen">Generated</span><b>${id}</b></figcaption>
+        </figure>
+      </div>
+      <details>
+        <summary>Generation settings</summary>
+        <pre>Loading…</pre>
+        <a href="${text}" target="_blank" rel="noopener">Open text file</a>
+      </details>`;
+    const details = card.querySelector('details');
+    details.addEventListener('toggle', async () => {
+      if (!details.open || details.dataset.loaded) return;
+      details.dataset.loaded = 'true';
+      const pre = details.querySelector('pre');
+      try {
+        const response = await fetch(text);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        pre.textContent = await response.text();
+      } catch (error) {
+        pre.textContent = `Could not load settings: ${error.message}`;
+      }
+    });
+    grid.appendChild(card);
+  }
+</script>
+</body>
+</html>

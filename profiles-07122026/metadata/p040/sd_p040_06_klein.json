@@ -1,0 +1,42 @@
+{
+  "image": "sd_p040_06_klein.png",
+  "profile_id": "p040",
+  "generated_at": 1796613420,
+  "slot": 6,
+  "content_class": "teasing",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch3_fix6 (v45): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, softskin recipe (V33_SOFTSKIN, no skin LoRA), canon body disabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p040 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": false,
+    "seed_base": 123006,
+    "resolution": [
+      1088,
+      1424
+    ]
+  },
+  "person": {
+    "identity": "a 28 woman, of Norwegian heritage, fine features, cool porcelain skin, long straight black hair, blue-grey eyes, a willowy lean frame, a slightly gap-toothed smile, full lips",
+    "gender": "woman",
+    "age": 28,
+    "city": "Helsinki Finland"
+  },
+  "shot": {
+    "content_class": "teasing",
+    "explicit": false
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k06.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has a slim build under her clothing, with a small bust and round breast shape.; The woman appears to have a slim build, with a slender waist and hips. Her bust size is medium, and she has a perky and firm breast shape, giving the impression of being perky and firm.; The woman appears to have a slim build with a smaller bust size, round breast shape, and a perky and firm breast lift.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

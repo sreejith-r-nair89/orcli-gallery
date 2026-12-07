@@ -1,0 +1,42 @@
+{
+  "image": "sd_p035_06_klein.png",
+  "profile_id": "p035",
+  "generated_at": 1796613756,
+  "slot": 6,
+  "content_class": "teasing",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch3_fix6 (v45): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, softskin recipe (V33_SOFTSKIN, no skin LoRA), canon body disabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p035 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": false,
+    "seed_base": 122506,
+    "resolution": [
+      1056,
+      1472
+    ]
+  },
+  "person": {
+    "identity": "a 38 woman, of Polish heritage, a heart-shaped face, fair skin with freckles, shoulder-length wavy strawberry blonde hair, green eyes, a petite frame, prominent front teeth, full lips",
+    "gender": "woman",
+    "age": 38,
+    "city": "Stockholm Sweden"
+  },
+  "shot": {
+    "content_class": "teasing",
+    "explicit": false
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k06.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman appears to have a slim build, with a flat waist and hips, and her bust seems to be medium in size with a round shape. Her breasts appear perky and firm, suggesting a natural and well-supported bust.; The woman appears to have a medium build with a noticeable waist and hips, a medium bust size, and her breasts are round in shape with a natural lift.; The woman's body build appears to be average, with a noticeable waist and hips. Her bust size seems medium, and her breast shape appears to be round. Her breast lift looks perky and firm.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

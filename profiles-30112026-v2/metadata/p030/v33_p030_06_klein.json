@@ -1,0 +1,42 @@
+{
+  "image": "v33_p030_06_klein.png",
+  "profile_id": "p030",
+  "generated_at": 1796021632,
+  "slot": 6,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p030 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 122006,
+    "resolution": [
+      992,
+      1568
+    ]
+  },
+  "person": {
+    "identity": "a 39 woman, of Italian heritage, a long face with a pointed chin, light olive skin, a blunt fringe and long black hair, green-hazel eyes, a slim build, prominent front teeth, thick eyebrows",
+    "gender": "woman",
+    "age": 39,
+    "city": "Copenhagen Denmark"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_6.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has a large breast size, possibly a D or DD cup, with round, prominent nipples; her breasts hang naturally. She has smaller, pinkish areolas. Her waist is relatively narrow, and her hips are wider compared to her waist, creating a classic hourglass silhouette.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "image": "sd_p007_02_klein.png",
+  "profile_id": "p007",
+  "generated_at": 1796246104,
+  "slot": 2,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch2 (v41/v42): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p007 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 119702,
+    "resolution": [
+      1440,
+      1072
+    ]
+  },
+  "person": {
+    "identity": "a 27 woman, of Norwegian heritage, a narrow oval face, cool porcelain skin, shoulder-length light brown hair, blue eyes, a lean dancer's build, a slightly crooked left canine tooth, a cleft chin",
+    "gender": "woman",
+    "age": 27,
+    "city": "Prague Czechia"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k2.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has a slim build, with a slim waist and hips, and appears to have a small bust.; The woman appears to have a slim build, with noticeable hips and a modest bust size.; The woman appears to have a slim build, with a narrow waist and hips, and a relatively small bust.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

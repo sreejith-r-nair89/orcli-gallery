@@ -1,0 +1,42 @@
+{
+  "image": "v33_p037_01_klein.png",
+  "profile_id": "p037",
+  "generated_at": 1796021634,
+  "slot": 1,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p037 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 122701,
+    "resolution": [
+      1520,
+      1008
+    ]
+  },
+  "person": {
+    "identity": "a 34 woman, of Norwegian heritage, an oblong face, ruddy fair skin, long straight dark blonde hair, blue-grey eyes, a tall slim frame, a slightly gap-toothed smile, a strong jawline",
+    "gender": "woman",
+    "age": 34,
+    "city": "Oslo Norway"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_1.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has medium-sized breasts, which appear to be a B or C cup size, with round and symmetrical shapes. Her areolas are medium-sized and pink in color, with slightly darker pigmentation around the edges. Her waist is slender, and her hips are fuller, creating a classic hourglass figure.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

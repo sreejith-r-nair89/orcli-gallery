@@ -1,0 +1,42 @@
+{
+  "image": "v33_p017_04_klein.png",
+  "profile_id": "p017",
+  "generated_at": 1795339759,
+  "slot": 4,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33/v34): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p017 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 120704,
+    "resolution": [
+      1072,
+      1440
+    ]
+  },
+  "person": {
+    "identity": "a 45 woman, of Norwegian heritage, a softly rounded jaw, cool porcelain skin, tightly coiled blonde hair, blue-grey eyes, a lean dancer's build, a slightly crooked left canine tooth, arched eyebrows, dimples in both cheeks",
+    "gender": "woman",
+    "age": 45,
+    "city": "Barcelona Spain"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": null
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has large, round breasts with small, dark areolas and nipples. Her waist is relatively narrow compared to her hips, which are wider.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "image": "v33_p045_01_klein.png",
+  "profile_id": "p045",
+  "generated_at": 1796021636,
+  "slot": 1,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p045 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 123501,
+    "resolution": [
+      1072,
+      1440
+    ]
+  },
+  "person": {
+    "identity": "a 30 woman, of Polish heritage, an oblong face, pale skin, long dark brown hair, green eyes, a voluptuous hourglass figure, prominent front teeth, defined cheekbones",
+    "gender": "woman",
+    "age": 30,
+    "city": "Copenhagen Denmark"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_1.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has large breast size, possibly a D cup or larger, with round, slightly sagging shapes and prominent areolas. Her nipples are visible and of medium size. She has a medium build with a wide waist and hips compared to her torso.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "image": "sd_p002_02_klein.png",
+  "profile_id": "p002",
+  "generated_at": 1796233323,
+  "slot": 2,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch2 (v41/v42): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p002 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 119202,
+    "resolution": [
+      1072,
+      1440
+    ]
+  },
+  "person": {
+    "identity": "a 24 woman, of Polish heritage, an oval face, fair skin, short curly dark brown hair, grey eyes, a pear-shaped figure with wider hips, slightly uneven front teeth, dimples in both cheeks",
+    "gender": "woman",
+    "age": 24,
+    "city": "Dublin Ireland"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k2.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman appears to have an average body build with a slim waist and hips, and an average bust size.; The woman appears to have a slim build, with a small bust and a thin waist, suggesting an overall average figure.; The woman appears to have a slim build with a narrower waist, average hips, and a modest bust.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

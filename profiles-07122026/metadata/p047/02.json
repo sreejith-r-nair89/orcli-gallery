@@ -1,0 +1,56 @@
+{
+  "image": "02.png",
+  "profile_id": "p047",
+  "generated_at": 1796508739,
+  "prompt": "a candid phone photo. The subject is a 44 woman, of Norwegian heritage, a long face with a pointed chin, fair skin, long light brown hair, green eyes, an average build, slightly uneven front teeth, a strong jawline, full lips, clear, unmarked skin - no freckles, no moles, no beauty marks, no birthmarks, wearing an oversized sweater and a skirt, in the exact real location shown in the background reference photo. Physique: an average build - her body must clearly read that way in this shot; do not substitute a generic slim model figure. Photo quality: visible digital noise. Image 2 is a real BACKGROUND photo of the location. Do NOT paste a person onto it - RE-PHOTOGRAPH this scene with the person present in it, as one single exposure taken by one camera. Everything about the person must be governed by that photo: (a) LIGHT - the same direction, hardness and colour temperature; if the scene is overcast the person has soft shadows, if the sun is low and warm the person is lit warm from that same side; (b) SHADOW - the person casts a real shadow on the actual ground, falling the same way as every other shadow in the photo, and is in firm contact with the ground, never floating; (c) SCALE and PERSPECTIVE - sized correctly against doors, cars, railings and kerbs, placed at the scene's own eye level and horizon; (d) CAMERA - the same exposure, contrast, colour cast, sharpness, depth of field and grain as the background; if the background is slightly soft or noisy the person is too. No cut-out edge, no halo or outline, no relighting the person separately, no crisp subject against a soft plate. Any person in it is not the subject - ignore their face, identity and clothing - but their pose IS the template: the generated photo MUST reproduce that person's body pose, head angle (tilt, tip and turn), gaze direction (the eyes land exactly where that person's eyes look - into the lens means direct eye contact with the viewer), camera angle, framing and crop, the same silhouette, as if traced. Do not straighten the head or turn the face toward the camera.This photo is the ONLY source of the location: disregard the setting, room or backdrop visible behind the person in every other reference image, including Image 1 - those supply identity, pose and style only, never the place. IMPORTANT: the clothing must suit this real place. If the setting is a workplace, shop, transport, or any formal or public indoor location, dress the person appropriately for it and do NOT use swimwear, gym wear or loungewear there - keep the outfit's colour and style but make it plausible for the scene. The location in words: \"A hotel room with a large bed covered in white linens, flanked by two wooden nightstands, each with a white lampshade and a wall-mounted lamp, under a beige wall with a framed landscape artwork, illuminated by warm, side lighting.\". If the photo does not come through, recreate that place from the description. The pose in words: \"The person is lying on their front, resting against a bed, at a three-quarter angle to the camera, with their head turned 45 degrees to the right and tilted 15 degrees to the left, eyes looking to the right, the right arm is bent with the hand resting on the bed, the left arm is bent with the hand resting on the chest, the legs are bent at the knees with the feet pointing upwards, and the camera is at waist-up height\". Follow that description exactly - above all the head angle, the camera height and where the eyes look. The gaze is part of the pose: when the description says eyes into the camera, the photo must make direct eye contact with the lens; when it says the eyes look away, they stay away. Never let the gaze drift to a different direction than the reference. This photo ALSO supplies the photographic style: copy its camera/phone character, colour cast, softness, sharpness and grain exactly. Image 3 is a POSE MAP - a line skeleton traced from the pose reference photo, sent because the photo itself may not come through. The white lines are the torso, arms and legs. The yellow head carries the exact head angle: the line through the eyes is how far the head is TILTED sideways, and the orange nose line shows which way the head is TURNED and how far the chin tips up or down. Reproduce it precisely - above all the head tilt and turn; do not straighten the head into a generic front-on portrait. It carries no face, identity, clothing or scene - and no gaze: the eyes follow the pose description, not the drawing. Keep the SAME underlying facial features and bone structure as the identity reference (Image 1) (same person - face shape, eye colour, nose, hairline), taking the identity ONLY from Image 1, never from the other reference images, but keep them a real, naturally good-looking everyday person - not a retouched model and not studio-perfect. Expression: copy the facial expression of the person in the pose reference photo exactly - the same smile or lack of it, the same mouth (open or closed), the same mood in the eyes. Ignore the setting or room visible behind the person in Image 1 - take ONLY the face, hair and body from it; the location comes ONLY from the background reference photo. This is a real, casual photo for a DATING PROFILE - taken on a phone by a friend who was there, never a studio or corporate headshot. The person looks their best, warm, approachable and confident, at a flattering angle. Relaxed and authentic, not stiff, not corporate. One genuine photograph: the person and the place exposed together by the same camera at the same moment. Natural skin with real texture. Take the light, white balance, contrast, sharpness and grain entirely from the background photo - do not add any lighting of your own. Not CGI, not an illustration, not a composite or montage. Correct natural human anatomy: two hands with the right number of fingers, no duplicated or extra limbs.",
+  "request": {
+    "model": "bytedance-seed/seedream-5-0-pro",
+    "resolution": "2K",
+    "aspect_ratio": "3:2",
+    "output_size": [
+      1536,
+      1024
+    ],
+    "attempts": 1
+  },
+  "person": {
+    "identity": "a 44 woman, of Norwegian heritage, a long face with a pointed chin, fair skin, long light brown hair, green eyes, an average build, slightly uneven front teeth, a strong jawline, full lips",
+    "gender": "woman",
+    "age": 44,
+    "city": "Stockholm Sweden"
+  },
+  "shot": {
+    "place": "a bathroom mirror",
+    "clothing": "an oversized sweater and a skirt",
+    "clothing_planned": "an oversized sweater and a skirt",
+    "shot_type": "a casual standing phone photo",
+    "expression": "a soft, inviting slight closed-mouth smile, no teeth showing",
+    "framing": "a full-body shot, the subject clearly the focus",
+    "gaze": "looking off to the side with a soft closed-mouth smile",
+    "camera_height": "camera held slightly above (selfie feel)",
+    "is_selfie": false,
+    "pose": ""
+  },
+  "spice": {
+    "profile_ceiling": "spicy",
+    "planned": "sfw",
+    "delivered": "sfw",
+    "downgraded": false
+  },
+  "settings": {
+    "framing": "candid",
+    "look": "raw",
+    "temperament": "warm",
+    "capture_style": "Warm indoor tungsten lamp light, soft and slightly grainy, cosy evening feel.",
+    "grain": 0.748,
+    "grain_mode": "auto",
+    "faceswap": false,
+    "content_filter": false
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "pose": null,
+    "style": null,
+    "background": "1 (154).jpg"
+  }
+}

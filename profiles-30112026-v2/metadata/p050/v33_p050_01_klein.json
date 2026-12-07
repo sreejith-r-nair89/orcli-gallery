@@ -1,0 +1,42 @@
+{
+  "image": "v33_p050_01_klein.png",
+  "profile_id": "p050",
+  "generated_at": 1796021638,
+  "slot": 1,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p050 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 124001,
+    "resolution": [
+      1040,
+      1488
+    ]
+  },
+  "person": {
+    "identity": "a 26 woman, of Italian heritage, a narrow oval face, olive skin, long reddish brown hair, brown eyes, a short curvy frame, slightly uneven front teeth, a small nose",
+    "gender": "woman",
+    "age": 26,
+    "city": "Amsterdam Netherlands"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_1.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman's breast size appears to be a C cup, with rounded, symmetrical shapes that hang naturally. Her areolas and nipples are of average size and appear to be a light brown color. Her waist is slightly defined, and her hips are broader, typical of a pear-shaped figure.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

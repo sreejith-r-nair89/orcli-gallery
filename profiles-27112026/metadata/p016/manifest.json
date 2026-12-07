@@ -1,0 +1,74 @@
+{
+  "profile_id": "p016",
+  "identity": "a 36 woman, of Norwegian heritage, a round face with full cheeks, ruddy fair skin, pinned-up ash blonde hair, blue-grey eyes, a tall slim frame, a cleft chin",
+  "city": "Berlin Germany",
+  "framing": "candid",
+  "temperament": "reserved",
+  "model": "bytedance-seed/seedream-5-0-pro",
+  "faceswap": false,
+  "grain": "auto",
+  "spice": "spicy",
+  "generated_at": 1794918490,
+  "images": [
+    {
+      "file": "01.png",
+      "place": "a bedroom with an unmade bed",
+      "pose": "",
+      "clothing": "a blazer over a tee",
+      "spice": "sfw",
+      "background": "7224212_1.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "02.png",
+      "place": "a bathroom mirror",
+      "pose": "",
+      "clothing": "a chambray shirt and white jeans",
+      "spice": "sfw",
+      "background": "0108.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "03.png",
+      "place": "a cluttered kitchen",
+      "pose": "",
+      "clothing": "a floral midi dress",
+      "spice": "sfw",
+      "background": "rot180_img_4721.jpg",
+      "error": null,
+      "skipped": false
+    },
+    {
+      "file": "04.png",
+      "place": "a couch in a living room",
+      "pose": "",
+      "clothing": "a cropped knit top and high-waisted jeans",
+      "spice": "flirty",
+      "background": "rot180_img_4540_camila_1.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "05.png",
+      "place": "the driver's seat of a car",
+      "pose": "",
+      "clothing": "a fitted summer dress with a low back",
+      "spice": "flirty",
+      "background": "rot180_img_6370_cece.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "06.png",
+      "place": "a hallway mirror",
+      "pose": "",
+      "clothing": "a striped top and jeans",
+      "spice": "sfw",
+      "background": "rot180_dsc_5022.jpg",
+      "error": null,
+      "skipped": true
+    }
+  ]
+}

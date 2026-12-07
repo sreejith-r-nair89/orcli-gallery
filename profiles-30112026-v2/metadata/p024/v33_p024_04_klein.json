@@ -1,0 +1,42 @@
+{
+  "image": "v33_p024_04_klein.png",
+  "profile_id": "p024",
+  "generated_at": 1796021631,
+  "slot": 4,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p024 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 121404,
+    "resolution": [
+      1072,
+      1440
+    ]
+  },
+  "person": {
+    "identity": "a 40 woman, of Polish heritage, a round face, warm beige skin, tightly coiled light brown hair, blue eyes, a broad-shouldered frame, slightly uneven front teeth, full lips, deep-set eyes",
+    "gender": "woman",
+    "age": 40,
+    "city": "Oslo Norway"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_4.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has a medium cup size breast with a round shape and medium hang, a small areola and pink nipple, a slim waist, and a narrow hip build.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

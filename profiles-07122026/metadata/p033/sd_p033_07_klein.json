@@ -1,0 +1,42 @@
+{
+  "image": "sd_p033_07_klein.png",
+  "profile_id": "p033",
+  "generated_at": 1796598823,
+  "slot": 7,
+  "content_class": "teasing",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch3_fix6 (v45): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, softskin recipe (V33_SOFTSKIN, no skin LoRA), canon body disabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p033 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": false,
+    "seed_base": 122307,
+    "resolution": [
+      976,
+      1584
+    ]
+  },
+  "person": {
+    "identity": "a 36 woman, of Norwegian heritage, a triangular face, ruddy fair skin, a blunt fringe and long ash blonde hair, hazel eyes, a full figure, a slightly crooked left canine tooth, a dimple in the left cheek, clear skin",
+    "gender": "woman",
+    "age": 36,
+    "city": "Oslo Norway"
+  },
+  "shot": {
+    "content_class": "teasing",
+    "explicit": false
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k07.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman appears to have an average build, with a smaller bust size and a perky and firm breast lift. Her waist and hip impressions suggest a moderate figure, and her breast shape appears to be round.; The woman has a curvy body build with a prominent waist and hips, medium bust size, and teardrop-shaped breasts. Her bust appears to be perky and firm, contributing to a full figure overall.; The woman has a slim build with a narrow waist, a small bust size, and her breasts appear to be round with a perky and firm lift.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

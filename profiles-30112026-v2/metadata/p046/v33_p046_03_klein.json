@@ -1,0 +1,42 @@
+{
+  "image": "v33_p046_03_klein.png",
+  "profile_id": "p046",
+  "generated_at": 1796021637,
+  "slot": 3,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p046 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 123603,
+    "resolution": [
+      1440,
+      1072
+    ]
+  },
+  "person": {
+    "identity": "a 24 woman, of Polish heritage, a softly rounded jaw, fair skin, long dark brown hair, hazel eyes, a curvy figure, prominent front teeth, dimples in both cheeks",
+    "gender": "woman",
+    "age": 24,
+    "city": "Vienna Austria"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_3.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman appears to have a B cup size for each breast, with a round and full shape that hangs slightly away from the body. Her areolas are medium in size and reddish in color, with visible nipples. Her waist is relatively narrow, and her hips are wider, creating a balanced and proportionate body shape.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "image": "v33_p036_00_klein.png",
+  "profile_id": "p036",
+  "generated_at": 1796021634,
+  "slot": 0,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p036 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 122600,
+    "resolution": [
+      1072,
+      1440
+    ]
+  },
+  "person": {
+    "identity": "a 43 woman, of Norwegian heritage, fine features, fair skin, long straight blonde hair, grey eyes, a soft dad-bod style figure, slightly uneven front teeth, a small nose",
+    "gender": "woman",
+    "age": 43,
+    "city": "Barcelona Spain"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_0.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has large breast size (likely a D or DD cup), rounded breast shape with pronounced areolas and nipples, medium to large areola/nipple size, dark skin tone, medium waist-to-hip build.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

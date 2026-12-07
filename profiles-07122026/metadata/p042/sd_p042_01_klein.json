@@ -1,0 +1,42 @@
+{
+  "image": "sd_p042_01_klein.png",
+  "profile_id": "p042",
+  "generated_at": 1796621738,
+  "slot": 1,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch3_fix6 (v45): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, softskin recipe (V33_SOFTSKIN, no skin LoRA), canon body disabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p042 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": false,
+    "seed_base": 123201,
+    "resolution": [
+      1472,
+      1056
+    ]
+  },
+  "person": {
+    "identity": "a 45 woman, of Polish heritage, a wide square face, warm beige skin, a short bob dark blonde hair, green eyes, a slightly heavyset figure, small even teeth, defined cheekbones, a warm friendly face",
+    "gender": "woman",
+    "age": 45,
+    "city": "Lisbon Portugal"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k01.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has a slim build, with a slender waist and hips, and appears to have a medium bust size. Her breasts are round, giving a perky and firm impression.; The woman appears to have a slim build with a relatively flat waist and hips, medium bust size, and round breast shape. Her breasts seem perky and firm.; The woman appears to have a slim build with no apparent waist or hip impression, a medium bust size, and her breasts have a teardrop shape, giving a natural and firm impression.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

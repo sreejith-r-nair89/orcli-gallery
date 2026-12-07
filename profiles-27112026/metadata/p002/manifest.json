@@ -1,0 +1,74 @@
+{
+  "profile_id": "p002",
+  "identity": "a 33 woman, of Polish heritage, a wide forehead and narrow chin, warm beige skin, a short bob ash blonde hair, hazel eyes, a slim build, a faint scar through the left eyebrow",
+  "city": "Lisbon Portugal",
+  "framing": "candid",
+  "temperament": "reserved",
+  "model": "bytedance-seed/seedream-5-0-pro",
+  "faceswap": false,
+  "grain": "auto",
+  "spice": "spicy",
+  "generated_at": 1794864808,
+  "images": [
+    {
+      "file": "01.png",
+      "place": "a bedroom with an unmade bed",
+      "pose": "",
+      "clothing": "an oversized sweater and a skirt",
+      "spice": "sfw",
+      "background": "10178070_3.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": null,
+      "place": "a bathroom mirror",
+      "pose": "",
+      "clothing": "a jumper and jeans",
+      "spice": "sfw",
+      "background": "dsc_7294.jpg",
+      "error": "ApiError: Seed refused this prompt (Seedream blocked this request through content moderation.) - it will refuse an identical retry.",
+      "skipped": false
+    },
+    {
+      "file": "03.png",
+      "place": "a cluttered kitchen",
+      "pose": "",
+      "clothing": "a fitted little black going-out dress",
+      "spice": "flirty",
+      "background": "dsc_9031_catalina_1.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "04.png",
+      "place": "a couch in a living room",
+      "pose": "",
+      "clothing": "a denim jacket and top",
+      "spice": "sfw",
+      "background": "dsc_9538.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "05.png",
+      "place": "the driver's seat of a car",
+      "pose": "",
+      "clothing": "a sweatshirt and cargo trousers",
+      "spice": "sfw",
+      "background": "10.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "06.png",
+      "place": "a hallway mirror",
+      "pose": "",
+      "clothing": "a wrap dress that fits close",
+      "spice": "flirty",
+      "background": "7712470_9_1.jpg",
+      "error": null,
+      "skipped": true
+    }
+  ]
+}

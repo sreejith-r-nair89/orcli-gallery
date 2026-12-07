@@ -1,0 +1,74 @@
+{
+  "profile_id": "p048",
+  "identity": "a 36 woman, of Italian heritage, a diamond-shaped face, golden-toned skin, shoulder-length wavy chestnut hair, brown eyes, a full figure, dimples in both cheeks",
+  "city": "Copenhagen Denmark",
+  "framing": "candid",
+  "temperament": "expressive",
+  "model": "bytedance-seed/seedream-5-0-pro",
+  "faceswap": false,
+  "grain": "auto",
+  "spice": "spicy",
+  "generated_at": 1794919309,
+  "images": [
+    {
+      "file": "01.png",
+      "place": "a bedroom with an unmade bed",
+      "pose": "",
+      "clothing": "a button-up shirt and trousers",
+      "spice": "sfw",
+      "background": "dsc_2696_1.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "02.png",
+      "place": "a bathroom mirror",
+      "pose": "",
+      "clothing": "a leather jacket over a tee",
+      "spice": "sfw",
+      "background": "10302724_0_1.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "03.png",
+      "place": "a cluttered kitchen",
+      "pose": "",
+      "clothing": "athletic leggings and a fitted sports top",
+      "spice": "flirty",
+      "background": "0154_1.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "04.png",
+      "place": "a couch in a living room",
+      "pose": "",
+      "clothing": "a striped top and jeans",
+      "spice": "sfw",
+      "background": "rot180_img_3522.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "05.png",
+      "place": "the driver's seat of a car",
+      "pose": "",
+      "clothing": "a fitted little black going-out dress",
+      "spice": "flirty",
+      "background": "7295337_5.jpg",
+      "error": null,
+      "skipped": true
+    },
+    {
+      "file": "06.png",
+      "place": "a hallway mirror",
+      "pose": "",
+      "clothing": "a turtleneck and jeans",
+      "spice": "sfw",
+      "background": "0055_1.jpg",
+      "error": null,
+      "skipped": true
+    }
+  ]
+}

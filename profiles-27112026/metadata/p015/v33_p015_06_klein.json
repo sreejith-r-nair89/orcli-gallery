@@ -1,0 +1,42 @@
+{
+  "image": "v33_p015_06_klein.png",
+  "profile_id": "p015",
+  "generated_at": 1795292157,
+  "slot": 6,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch (v33/v34): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, canon body enabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p015 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": true,
+    "seed_base": 120506,
+    "resolution": [
+      1520,
+      1008
+    ]
+  },
+  "person": {
+    "identity": "a 39 woman, of Norwegian heritage, an oval face, fair skin, long platinum blonde hair, grey eyes, a soft rounded figure, a slightly crooked left canine tooth, a strong jawline",
+    "gender": "woman",
+    "age": 39,
+    "city": "Stockholm Sweden"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": null
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman has a large, round breast size, likely a C or D cup, with small, darker areolas and nipples. Her breast shape is full and hangs naturally, with a moderate build around the waist and hips.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "image": "sd_p050_08_klein.png",
+  "profile_id": "p050",
+  "generated_at": 1796612800,
+  "slot": 8,
+  "content_class": "teasing",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch3_fix6 (v45): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, softskin recipe (V33_SOFTSKIN, no skin LoRA), canon body disabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p050 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": false,
+    "seed_base": 124008,
+    "resolution": [
+      1072,
+      1440
+    ]
+  },
+  "person": {
+    "identity": "a 26 woman, of Italian heritage, a narrow oval face, olive skin, long reddish brown hair, brown eyes, a short curvy frame, slightly uneven front teeth, a small nose",
+    "gender": "woman",
+    "age": 26,
+    "city": "Amsterdam Netherlands"
+  },
+  "shot": {
+    "content_class": "teasing",
+    "explicit": false
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k08.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman appears to have a slender build with a well-defined waist, suggesting a lean figure. Her bust size seems medium, and her breast shape is round. Her breasts appear perky and firm, giving an impression of natural lift.; The woman has a slim build, with a small bust size and medium width of her hips. Her shape appears curvy, with round, wide-set breasts that suggest a natural, perky figure.; The woman appears to have an average build, with a noticeable waist and hips, and a medium bust size. Her bust shape is round, and her breast lift is natural.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

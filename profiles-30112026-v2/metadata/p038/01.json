@@ -1,0 +1,56 @@
+{
+  "image": "01.png",
+  "profile_id": "p038",
+  "generated_at": 1794913449,
+  "prompt": "a candid phone photo. The subject is a 41 woman, of Norwegian heritage, high cheekbones, ruddy fair skin, a short bob light brown hair, blue eyes, a petite frame, defined cheekbones, a cleft chin, clear, unmarked skin - no freckles, no moles, no beauty marks, no birthmarks, wearing a denim jacket and top, in the exact real location shown in the background reference photo. Physique: a petite frame - her body must clearly read that way in this shot; do not substitute a generic slim model figure. Image 2 is a real BACKGROUND photo of the location. Do NOT paste a person onto it - RE-PHOTOGRAPH this scene with the person present in it, as one single exposure taken by one camera. Everything about the person must be governed by that photo: (a) LIGHT - the same direction, hardness and colour temperature; if the scene is overcast the person has soft shadows, if the sun is low and warm the person is lit warm from that same side; (b) SHADOW - the person casts a real shadow on the actual ground, falling the same way as every other shadow in the photo, and is in firm contact with the ground, never floating; (c) SCALE and PERSPECTIVE - sized correctly against doors, cars, railings and kerbs, placed at the scene's own eye level and horizon; (d) CAMERA - the same exposure, contrast, colour cast, sharpness, depth of field and grain as the background; if the background is slightly soft or noisy the person is too. No cut-out edge, no halo or outline, no relighting the person separately, no crisp subject against a soft plate. Any person in it is not the subject - ignore their face, identity and clothing - but their pose IS the template: the generated photo MUST reproduce that person's body pose, head angle (tilt, tip and turn), gaze direction, camera angle, framing and crop, the same silhouette, as if traced. Do not straighten the head or turn the face toward the camera.This photo is the ONLY source of the location: disregard the setting, room or backdrop visible behind the person in every other reference image, including Image 1 - those supply identity, pose and style only, never the place. IMPORTANT: the clothing must suit this real place. If the setting is a workplace, shop, transport, or any formal or public indoor location, dress the person appropriately for it and do NOT use swimwear, gym wear or loungewear there - keep the outfit's colour and style but make it plausible for the scene. The location in words: \"An outdoor setting with a rough, grey brick wall on the left and blurred green foliage on the right, illuminated by warm, directional daylight from the upper left.\". If the photo does not come through, recreate that place from the description. The pose in words: \"The person is leaning against a wall, angled three-quarters to the camera, with their head turned 30 degrees to the right and tilted 15 degrees down, gazing off to the right, with their left arm resting on the wall and their right arm bent with the hand near their chest, and their legs are not visible, framed from the waist up at eye level. The facial expression is neutral, with a closed mouth and soft eyes.\". Follow that description exactly - above all the head angle, the camera height and where the eyes look. This photo ALSO supplies the photographic style: copy its camera/phone character, colour cast, softness, sharpness and grain exactly. Image 3 is a POSE MAP - a line skeleton traced from the pose reference photo, sent because the photo itself may not come through. The white lines are the torso, arms and legs. The yellow head carries the exact head angle: the line through the eyes is how far the head is TILTED sideways, and the orange nose line shows which way the head is TURNED and how far the chin tips up or down. Reproduce it precisely - above all the head tilt and turn; do not straighten the head into a generic front-on portrait. It carries no face, identity, clothing or scene. Keep the SAME underlying facial features and bone structure as the identity reference (Image 1) (same person - face shape, eye colour, nose, hairline), taking the identity ONLY from Image 1, never from the other reference images, but keep them a real, naturally good-looking everyday person - not a retouched model and not studio-perfect. Expression: copy the facial expression of the person in the pose reference photo exactly - the same smile or lack of it, the same mouth (open or closed), the same mood in the eyes. Ignore the setting or room visible behind the person in Image 1 - take ONLY the face, hair and body from it; the location comes ONLY from the background reference photo. This is a real, casual photo for a DATING PROFILE - taken on a phone by a friend who was there, never a studio or corporate headshot. The person looks their best, warm, approachable and confident, at a flattering angle. Relaxed and authentic, not stiff, not corporate. One genuine photograph: the person and the place exposed together by the same camera at the same moment. Natural skin with real texture. Take the light, white balance, contrast, sharpness and grain entirely from the background photo - do not add any lighting of your own. Not CGI, not an illustration, not a composite or montage. Correct natural human anatomy: two hands with the right number of fingers, no duplicated or extra limbs.",
+  "request": {
+    "model": "bytedance-seed/seedream-5-0-pro",
+    "resolution": "2K",
+    "aspect_ratio": "2:3",
+    "output_size": [
+      1024,
+      1536
+    ],
+    "attempts": 1
+  },
+  "person": {
+    "identity": "a 41 woman, of Norwegian heritage, high cheekbones, ruddy fair skin, a short bob light brown hair, blue eyes, a petite frame, defined cheekbones, a cleft chin",
+    "gender": "woman",
+    "age": 41,
+    "city": "Barcelona Spain"
+  },
+  "shot": {
+    "place": "a bedroom with an unmade bed",
+    "clothing": "a denim jacket and top",
+    "clothing_planned": "a denim jacket and top",
+    "shot_type": "an environmental photo, doing an everyday activity",
+    "expression": "a warm, genuine closed-mouth smile, lips together, no teeth showing",
+    "framing": "a flattering upper-body shot",
+    "gaze": "looking warmly toward the camera",
+    "camera_height": "shot at eye level",
+    "is_selfie": false,
+    "pose": ""
+  },
+  "spice": {
+    "profile_ceiling": "spicy",
+    "planned": "sfw",
+    "delivered": "sfw",
+    "downgraded": false
+  },
+  "settings": {
+    "framing": "candid",
+    "look": "raw",
+    "temperament": "expressive",
+    "capture_style": "A 35mm point-and-shoot on film: soft grain, gentle halation, warm slightly faded colours.",
+    "grain": 0.97,
+    "grain_mode": "auto",
+    "faceswap": false,
+    "content_filter": false
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "pose": "10178070_4.jpg",
+    "style": "10178070_4.jpg",
+    "background": "10178070_4.jpg"
+  }
+}

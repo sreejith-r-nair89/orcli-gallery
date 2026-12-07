@@ -1,0 +1,42 @@
+{
+  "image": "sd_p036_03_klein.png",
+  "profile_id": "p036",
+  "generated_at": 1796613731,
+  "slot": 3,
+  "content_class": "explicit",
+  "request": {
+    "model": "FLUX Klein (local ComfyUI, pod GPU)",
+    "pipeline": "gen_sd_batch3_fix6 (v45): ComfyUI FLUX Klein txt2img with per-profile identity LoRA, softskin recipe (V33_SOFTSKIN, no skin LoRA), canon body disabled, slot reference supplies pose/room/outfit",
+    "identity_lora": "p036 identity LoRA trained on the profile's synthetic non-explicit set",
+    "canon_body": false,
+    "seed_base": 122603,
+    "resolution": [
+      864,
+      1776
+    ]
+  },
+  "person": {
+    "identity": "a 43 woman, of Norwegian heritage, fine features, fair skin, long straight blonde hair, grey eyes, a soft dad-bod style figure, slightly uneven front teeth, a small nose",
+    "gender": "woman",
+    "age": 43,
+    "city": "Barcelona Spain"
+  },
+  "shot": {
+    "content_class": "explicit",
+    "explicit": true
+  },
+  "references": {
+    "identity": "00_portrait.png",
+    "slot_reference": "ref_k03.jpg"
+  },
+  "compliance": {
+    "ai_generated": true,
+    "synthetic_person": true,
+    "real_person": false,
+    "adult_subject": true,
+    "identity_source": "fictional persona; face/identity come from the synthetic anchor portrait 00_portrait.png and its derived non-explicit set",
+    "reference_use": "the slot reference photo supplies pose, room, lighting and outfit only - never identity or face",
+    "body_notes": "The woman appears to have a medium build with a slim waist, average hips, and medium bust size. Her breast shape seems to be round, and her bust is perky and firm.; The woman appears to have a slim build with a small waist and hips. She has a medium bust size and round, teardrop-shaped breasts that seem to be perky and firm.; The woman appears to have a curvy figure with a medium waist and hip impression. Her bust size seems to be medium, and her breast shape looks round. Her breast lift is perky and firm, suggesting a natural and youthful appearance.",
+    "skin_marks_policy": "no moles, freckles or beauty marks added (marks NONE)"
+  }
+}

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real references - new person, new setting - 15 sets (10 Dec 2026)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #111418; color: #e6e8eb; padding: 2rem; }
+  header { max-width: 1400px; margin: 0 auto 1.5rem; }
+  h1 { font-size: 1.6rem; font-weight: 650; }
+  header p { color: #9aa3ad; margin-top: .35rem; font-size: .95rem; max-width: 70rem; line-height: 1.45; }
+  nav { max-width: 1400px; margin: 0 auto 2rem; display: flex; gap: .4rem; flex-wrap: wrap; }
+  nav a { color: #cfe3ff; background: #1c2128; border: 1px solid #2d333b; border-radius: 6px; padding: .25rem .7rem; text-decoration: none; font-size: .9rem; }
+  nav a:hover { background: #2d333b; }
+  main { max-width: 1400px; margin: 0 auto; }
+  section { margin-bottom: 2.5rem; scroll-margin-top: 1rem; }
+  h2 { font-size: 1.1rem; font-weight: 600; color: #adbac7; margin-bottom: .3rem; }
+  .meta { color: #768390; font-size: .85rem; margin-bottom: .8rem; border-bottom: 1px solid #2d333b; padding-bottom: .5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+  figure { background: #1c2128; border: 1px solid #2d333b; border-radius: 10px; overflow: hidden; }
+  figure img { display: block; width: 100%; height: auto; background: #0d1117; }
+  figcaption { padding: .55rem .8rem; font-size: .85rem; color: #9aa3ad; display: flex; align-items: center; gap: .5rem; }
+  figcaption a { color: #9aa3ad; margin-left: auto; font-size: .8rem; }
+  .step { display: inline-flex; align-items: center; justify-content: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: #316dca; color: #fff; font-size: .75rem; font-weight: 700; flex: none; }
+  details { margin-top: .6rem; color: #768390; font-size: .8rem; }
+  details summary { cursor: pointer; }
+  details p { margin-top: .4rem; line-height: 1.45; color: #9aa3ad; }
+  @media (max-width: 600px) { body { padding: 1rem; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Real references &rarr; new person, new setting &mdash; 15 sets (10 Dec 2026)</h1>
+  <p>Each set: reference photo &rarr; skeleton taken from it &rarr; a new synthetic person &rarr; the same image at full size. The new person keeps the reference's pose, framing, rough age, ethnicity and general type, but is a different person in a clearly different photo: an everyday place of the opposite kind (indoor &harr; outdoor) with that place's own natural light, and different everyday clothes. No beautification: flattering face words are dropped from the prompt, the person is described as ordinary, skin keeps pores, lines and uneven tone, and skin is never lightened or the body slimmed relative to the reference. The reference photo itself is never given to the model. Krea2 turbo + OpenPose LoRA + phonephoto / realistic-skin LoRAs, 10 steps, then a skin-texture refine pass (1.5&times; upscale, denoise 0.22).
+  15 sets. All generated people are AI-generated.</p>
+</header>
+<nav><a href="#set-1-1">1_1</a> <a href="#set-1-33">1_33</a> <a href="#set-1-66">1_66</a> <a href="#set-1-87">1_87</a> <a href="#set-2-33">2_33</a> <a href="#set-3-15">3_15</a> <a href="#set-3-94">3_94</a> <a href="#set-1-222">1_222</a> <a href="#set-2-104">2_104</a> <a href="#set-2-162">2_162</a> <a href="#set-2-192">2_192</a> <a href="#set-3-109">3_109</a> <a href="#set-3-177">3_177</a> <a href="#set-3-232">3_232</a> <a href="#set-root-268">root_268</a></nav>
+<main>
+  <section id="set-1-1">
+    <h2>Reference 1_1</h2>
+    <div class="meta">woman · 30 · new setting: a train platform with the station canopy behind; wearing a burgundy turtleneck</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-1%20-%20reference.png" width="384" height="384" alt="Reference 1_1" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-1%20-%20skeleton.png" width="768" height="768" alt="Reference 1_1 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-1%20-%20generated.png" width="384" height="384" alt="Generated for reference 1_1" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-1%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1_1, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-1%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera; her hands are visible only as described in the pose below, with natural fingers; she has exactly two arms and two hands, no extra hand anywhere: a head-and-shoulders portrait of one 30-year-old woman with light skin, round face, soft straight brows, small button nose, dark brown eyes, medium-length chestnut-blonde hair in a loose low twist with face-framing wavy strands and side-swept fringe. Head angle: Her face is turned about 50 degrees toward the right side of the picture, a three-quarter view: her nose points toward the right, the left cheek in the picture is wider and nearer the camera and the right cheek is narrower; her head tilts about 10 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); her shoulders are angled to the camera, not square-on, her body turned toward the right side of the picture; she looks straight into the lens with her eyes turned back toward the camera. She is wearing a burgundy turtleneck. Expression: neutral, lips slightly parted, gaze to the side. Pose: right arm extended toward the camera as in a selfie, forearm visible at lower right. Framing: selfie, head and upper torso, face in upper left, arm in foreground, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a train platform with the station canopy behind. Lighting: natural even daylight under a canopy, as it really falls in that place. Skin, as in the reference photo: smooth fairly even skin with fine texture, soft shine on forehead and cheek, slight warm flush, light makeup with red lips; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-1-33">
+    <h2>Reference 1_33</h2>
+    <div class="meta">woman · 30 · new setting: a supermarket car park with cars behind; wearing a black puffer jacket</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-33%20-%20reference.png" width="256" height="256" alt="Reference 1_33" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-33%20-%20skeleton.png" width="768" height="768" alt="Reference 1_33 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-33%20-%20generated.png" width="256" height="256" alt="Generated for reference 1_33" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-33%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1_33, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-33%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera: a head-and-shoulders portrait of one 30-year-old woman with light olive skin, long face, flat soft brows, small straight nose, thin lips, hazel-green eyes, auburn-brown hair in a looser high bun with a center part and wispy curtain strands. Head angle: Her face is turned straight to the camera; her head is upright and level, not tilted; her chin is slightly lowered, the camera a little above her eye level; her shoulders are angled to the camera, not square-on; she looks straight into the lens. She is wearing a black puffer jacket. Expression: neutral, closed mouth, serious stare. Framing: close selfie from above, face large in lower part, shoulders cropped, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a supermarket car park with cars behind. Lighting: natural flat grey daylight, as it really falls in that place. Skin, as in the reference photo: natural skin with visible pores and fine texture, slight shine on nose and forehead, no heavy makeup, faint redness on nose; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-1-66">
+    <h2>Reference 1_66</h2>
+    <div class="meta">woman · 39 · new setting: a bus stop on a residential street, terraced houses behind; wearing a navy knit jumper</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-66%20-%20reference.png" width="256" height="256" alt="Reference 1_66" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-66%20-%20skeleton.png" width="768" height="768" alt="Reference 1_66 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-66%20-%20generated.png" width="256" height="256" alt="Generated for reference 1_66" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-66%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1_66, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-66%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera; her hands are visible only as described in the pose below, with natural fingers; she has exactly two arms and two hands, no extra hand anywhere: a half-body portrait of one 39-year-old woman with light olive skin, oval face, straighter thicker brows, narrow nose, thinner lips, brown eyes, shoulder-length, looser waves, dark chocolate with ash-brown highlights, centre-parted. Head angle: Her face is turned about 35 degrees toward the right side of the picture, a three-quarter view: her nose points toward the right, the left cheek in the picture is wider and nearer the camera and the right cheek is narrower; her head tilts about 10 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); her chin is slightly lowered, the camera a little above her eye level; her shoulders are angled to the camera, not square-on, her body turned toward the right side of the picture; she looks straight into the lens with her eyes turned back toward the camera. She is wearing a navy knit jumper. Expression: neutral, faint closed-mouth smile. Pose: arm extended toward camera at bottom left as if taking a selfie. Framing: selfie half body, head upper centre, wide angle, background visible, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a bus stop on a residential street, terraced houses behind. Lighting: natural soft overcast daylight, as it really falls in that place. Skin, as in the reference photo: natural skin with visible fine texture and pores, slight shine on forehead, mild under-eye shadows, light makeup; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-1-87">
+    <h2>Reference 1_87</h2>
+    <div class="meta">woman · 32 · new setting: a back garden with a wooden fence and a shed; wearing a striped long-sleeve top</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-87%20-%20reference.png" width="256" height="256" alt="Reference 1_87" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-87%20-%20skeleton.png" width="768" height="768" alt="Reference 1_87 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-87%20-%20generated.png" width="256" height="256" alt="Generated for reference 1_87" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-87%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1_87, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-87%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur webcam frame from a video call, not a selfie; her hands are visible only as described in the pose below, with natural fingers; she has exactly two arms and two hands, no extra hand anywhere: a half-body portrait of one 32-year-old woman with fair skin, round face, straight soft brows, small nose, dark brown eyes, long wavy deep auburn hair, half up with a side part and a flatter crown. Head angle: Her face is turned straight to the camera; her head tilts about 10 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); she looks straight into the lens. She is wearing a striped long-sleeve top, no glasses. Expression: neutral, lips slightly parted, red lipstick. Pose: right hand resting under chin, fingers at jaw. Framing: half body seated, subject lower centre, lots of wall above, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a back garden with a wooden fence and a shed. Lighting: natural soft daylight, as it really falls in that place. Skin, as in the reference photo: smooth pale skin with low texture, matte, light makeup with red lips, glow from front screen; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-2-33">
+    <h2>Reference 2_33</h2>
+    <div class="meta">woman · 37 · new setting: a canal towpath with narrowboats and brick walls behind; wearing a black puffer jacket</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-33%20-%20reference.png" width="256" height="256" alt="Reference 2_33" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-33%20-%20skeleton.png" width="768" height="768" alt="Reference 2_33 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-33%20-%20generated.png" width="256" height="256" alt="Generated for reference 2_33" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-33%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2_33, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-33%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a half-body portrait of one 37-year-old woman with light olive skin, narrow oval face, thin straight brows, slim nose, dark brown eyes, short wavy dark brown bob with a center part and smoother finish. Head angle: Her face is turned only slightly, about 10 degrees, toward the right side of the picture, almost facing the camera; her head is upright and level, not tilted; she looks straight into the lens with her eyes turned back toward the camera. She is wearing a black puffer jacket. Expression: broad smile showing teeth. Framing: half body seated, head and torso, face upper centre, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a canal towpath with narrowboats and brick walls behind. Lighting: natural soft morning daylight, as it really falls in that place. Skin, as in the reference photo: natural skin with fine texture, moderate shine on forehead and nose, warm flush on cheeks, light makeup; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-3-15">
+    <h2>Reference 3_15</h2>
+    <div class="meta">woman · 44 · new setting: a quiet residential street with front gardens and parked cars; wearing a green fleece</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-15%20-%20reference.png" width="384" height="384" alt="Reference 3_15" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-15%20-%20skeleton.png" width="768" height="768" alt="Reference 3_15 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-15%20-%20generated.png" width="384" height="384" alt="Generated for reference 3_15" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-15%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3_15, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-15%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera; her hands are visible only as described in the pose below, with natural fingers; she has exactly two arms and two hands, no extra hand anywhere: a head-and-shoulders portrait of one 44-year-old woman with medium brown skin, oval face, thin arched brows, narrow nose, dark brown eyes, long thin braids, dark brown with burgundy tint, centre-parted, falling over both shoulders. Head angle: Her face is turned straight to the camera; her head tilts about 5 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); she looks straight into the lens. She is wearing a green fleece. Expression: soft closed-mouth smile. Pose: right arm raised behind her head, elbow visible, sleeve up. Framing: selfie, head and upper torso, face centred, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a quiet residential street with front gardens and parked cars. Lighting: natural low winter sun, as it really falls in that place. Skin, as in the reference photo: natural warm skin with visible fine texture and light sheen on the forehead and nose, slight flush, light makeup with mauve lips; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-3-94">
+    <h2>Reference 3_94</h2>
+    <div class="meta">woman · 38 · new setting: a park path with trees and a bench behind; wearing a navy knit jumper</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-94%20-%20reference.png" width="384" height="384" alt="Reference 3_94" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-94%20-%20skeleton.png" width="768" height="768" alt="Reference 3_94 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-94%20-%20generated.png" width="384" height="384" alt="Generated for reference 3_94" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-94%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3_94, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-94%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera: a head-and-shoulders portrait of one 38-year-old South Asian woman with tan skin (skin as deep and warm as in the reference, not lightened), narrower face, thinner arched brows, narrower nose, softer lips, dark brown eyes, long, softly wavy, dark brown with copper tones, centre-parted. Head angle: Her face is turned about 55 degrees toward the left side of the picture, a three-quarter view: her nose points toward the left, the right cheek in the picture is wider and nearer the camera and the left cheek is narrower; her head tilts about 25 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); her shoulders are angled to the camera, not square-on, her body turned toward the left side of the picture; she looks straight into the lens with her eyes turned back toward the camera. She is wearing a navy knit jumper. Expression: soft smile showing a few teeth. Framing: close selfie, head and shoulders, face upper centre, wide angle, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a park path with trees and a bench behind. Lighting: natural late-afternoon sun from one side, as it really falls in that place. Skin, as in the reference photo: natural skin with fine pores, soft sheen on cheeks and nose, light makeup with berry lips; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-1-222">
+    <h2>Reference 1_222</h2>
+    <div class="meta">woman · 33 · new setting: a small home office with a desk, a monitor and a corkboard behind; wearing a light blue cotton shirt</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-222%20-%20reference.png" width="128" height="128" alt="Reference 1_222" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-222%20-%20skeleton.png" width="768" height="768" alt="Reference 1_222 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-222%20-%20generated.png" width="128" height="128" alt="Generated for reference 1_222" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-222%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1_222, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-222%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a half-body portrait of one 33-year-old Black woman with dark brown skin (skin as deep and warm as in the reference, not lightened), round face, soft arched brows, broad nose, dark brown eyes, dark hair in a neat cornrow updo with a small bun. Head angle: Her face is turned only slightly, about 15 degrees, toward the right side of the picture, almost facing the camera; her head is upright and level, not tilted; her chin is slightly raised; her shoulders are angled to the camera, not square-on, her body turned toward the right side of the picture; she looks straight into the lens with her eyes turned back toward the camera. She is wearing a light blue cotton shirt, no glasses. Expression: neutral, closed mouth, pink lip tint. Framing: half body, subject at left, head and torso, face upper left, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a small home office with a desk, a monitor and a corkboard behind. Lighting: natural cool daylight from a window plus a desk lamp, as it really falls in that place. Skin, as in the reference photo: natural matte skin with fine texture, minimal makeup, pink lips; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-2-104">
+    <h2>Reference 2_104</h2>
+    <div class="meta">woman · 21 · new setting: a small balcony with railings and apartment blocks behind; wearing a plain white T-shirt under an open denim jacket</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-104%20-%20reference.png" width="128" height="128" alt="Reference 2_104" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-104%20-%20skeleton.png" width="768" height="768" alt="Reference 2_104 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-104%20-%20generated.png" width="128" height="128" alt="Generated for reference 2_104" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-104%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2_104, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-104%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a half-body portrait of one 21-year-old woman with fair skin, round face, thick straight brows, short wide nose, dark brown eyes, dark blonde hair pulled back into a low braid with loose strands at the sides and a side part. Head angle: Her face is turned only slightly, about 15 degrees, toward the left side of the picture, almost facing the camera; her head tilts about 5 degrees, the top of her head leaning toward the left side of the picture (the eye on the left of the picture is lower); she looks straight into the lens with her eyes turned back toward the camera. She is wearing a plain white T-shirt under an open denim jacket. Expression: neutral, closed mouth. Framing: half body, subject right of centre, head and torso, lots of dark background, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a small balcony with railings and apartment blocks behind. Lighting: natural bright overcast daylight, as it really falls in that place. Skin, as in the reference photo: natural skin with fine texture, matte, no visible makeup, slight pallor, under-eye shadows; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-2-162">
+    <h2>Reference 2_162</h2>
+    <div class="meta">woman · 21 · new setting: an outdoor market with stalls and awnings behind; wearing a plain white T-shirt under an open denim jacket</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-162%20-%20reference.png" width="128" height="128" alt="Reference 2_162" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-162%20-%20skeleton.png" width="768" height="768" alt="Reference 2_162 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-162%20-%20generated.png" width="128" height="128" alt="Generated for reference 2_162" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-162%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2_162, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-162%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a head-and-shoulders portrait of one 21-year-old woman with light skin, long oval face, strong straight brows, narrow nose, slim cheeks, dark brown eyes, long, softly wavy, dark ash brown with subtle lighter ends, deep side parting with a swept fringe. Head angle: Her face is turned straight to the camera; her head is upright and level, not tilted; her shoulders are angled to the camera, not square-on, her body turned toward the right side of the picture; she looks straight into the lens. She is wearing a plain white T-shirt under an open denim jacket. Expression: neutral, closed lips. Framing: head and shoulders, face centred, crown below top edge, cropped below the collarbone, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: an outdoor market with stalls and awnings behind. Lighting: natural dappled daylight under awnings, as it really falls in that place. Skin, as in the reference photo: natural matte skin, fine texture, slight warm redness on cheeks and nose, soft under-eye shadows, bare to very light makeup with muted lips; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-2-192">
+    <h2>Reference 2_192</h2>
+    <div class="meta">woman · 30 · new setting: a city pavement with shop fronts and parked cars, softly blurred; wearing a grey hoodie</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-192%20-%20reference.png" width="128" height="128" alt="Reference 2_192" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-192%20-%20skeleton.png" width="768" height="768" alt="Reference 2_192 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-192%20-%20generated.png" width="128" height="128" alt="Generated for reference 2_192" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-192%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2_192, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-192%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a head-and-shoulders portrait of one 30-year-old woman with light olive skin, long oval face, thin straight brows, narrow nose, thinner lips, slimmer cheeks, dark brown eyes, long, loose waves, dark chocolate brown with warm auburn tint, side-parted. Head angle: Her face is turned about 25 degrees toward the right side of the picture, a three-quarter view: her nose points toward the right, the left cheek in the picture is wider and nearer the camera and the right cheek is narrower; her head is upright and level, not tilted; her shoulders are angled to the camera, not square-on, her body turned toward the right side of the picture; she looks straight into the lens with her eyes turned back toward the camera. She is wearing a grey hoodie. Expression: neutral, closed lips, composed. Framing: head and shoulders, face centred, cropped at the chest, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a city pavement with shop fronts and parked cars, softly blurred. Lighting: natural overcast daylight, as it really falls in that place. Skin, as in the reference photo: smooth, shiny skin with soft pores, light sheen on forehead, cheeks and nose, flush on cheeks, full makeup with winged liner and deep red lipstick; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin: visible pores, fine lines, small blemishes, faint redness and uneven tone, natural asymmetry, a few stray flyaway hairs. No makeup airbrushing, no beauty filter, no glossy, waxy or plastic skin, not a studio or stock photo. Everyday snapshot quality: slightly soft focus, mild sensor noise, natural slightly muted colours. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-3-109">
+    <h2>Reference 3_109</h2>
+    <div class="meta">woman · 47 · new setting: a lived-in home kitchen with cabinets, a kettle and a window behind; wearing a green fleece</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-109%20-%20reference.png" width="384" height="384" alt="Reference 3_109" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-109%20-%20skeleton.png" width="768" height="768" alt="Reference 3_109 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-109%20-%20generated.png" width="384" height="384" alt="Generated for reference 3_109" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-109%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3_109, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-109%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera: a head-and-shoulders portrait of one 47-year-old woman with light olive skin, round-oval face, straight thinner brows, narrow nose, thinner lips, flatter cheeks, dark brown eyes, long, straight, dark brown with a few silver strands, side-parted. Head angle: Her face is turned only slightly, about 15 degrees, toward the left side of the picture, almost facing the camera; her head tilts about 25 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); she looks straight into the lens with her eyes turned back toward the camera. She is wearing a green fleece. Expression: soft closed-mouth smile. Framing: selfie, head and shoulders, face centred, cropped at the chest, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a lived-in home kitchen with cabinets, a kettle and a window behind. Lighting: natural window daylight from one side mixed with warm ceiling light, as it really falls in that place. Skin, as in the reference photo: mature skin with visible wrinkles at the eyes, forehead and cheeks, pores visible, matte with slight warm sheen, minimal makeup; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo. Age-appropriate skin: crow&#x27;s feet, smile lines, some loosening at the jaw and neck.</p></details>
+  </section>
+  <section id="set-3-177">
+    <h2>Reference 3_177</h2>
+    <div class="meta">woman · 37 · new setting: a living-room sofa with cushions and a bookshelf behind; wearing a checked flannel shirt</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-177%20-%20reference.png" width="384" height="384" alt="Reference 3_177" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-177%20-%20skeleton.png" width="768" height="768" alt="Reference 3_177 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-177%20-%20generated.png" width="384" height="384" alt="Generated for reference 3_177" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-177%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3_177, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-177%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a head-and-shoulders portrait of one 37-year-old woman with fair skin, rounder face, softly arched brows, shorter nose, grey-blue eyes, shoulder-length soft-wavy light brown hair with a side part and honey tones. Head angle: Her face is turned about 30 degrees toward the left side of the picture, a three-quarter view: her nose points toward the left, the right cheek in the picture is wider and nearer the camera and the left cheek is narrower; her head tilts about 5 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); she looks straight into the lens with her eyes turned back toward the camera. She is wearing a checked flannel shirt. Expression: neutral, lips slightly parted. Framing: head and upper torso, face centred, crown near top third, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a living-room sofa with cushions and a bookshelf behind. Lighting: natural soft lamp light with dim daylight from a window, as it really falls in that place. Skin, as in the reference photo: natural matte skin with visible fine pores and fine lines, slight redness on cheeks and nose, light under-eye shadow, bare to minimal makeup; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-3-232">
+    <h2>Reference 3_232</h2>
+    <div class="meta">woman · 41 · new setting: a seaside promenade with railings and grey sea behind; wearing a mustard cardigan over a white top</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-232%20-%20reference.png" width="384" height="384" alt="Reference 3_232" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-232%20-%20skeleton.png" width="768" height="768" alt="Reference 3_232 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-232%20-%20generated.png" width="384" height="384" alt="Generated for reference 3_232" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-232%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3_232, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-232%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur selfie taken with a phone&#x27;s front camera; her hands are visible only as described in the pose below, with natural fingers; she has exactly two arms and two hands, no extra hand anywhere: a half-body portrait of one 41-year-old woman with fair skin, round-oval face, soft low brows, short rounded nose, grey-blue eyes, long straight dark chestnut hair with soft layers, side parting. Head angle: Her face is turned only slightly, about 15 degrees, toward the right side of the picture, almost facing the camera; her head tilts about 10 degrees, the top of her head leaning toward the right side of the picture (the eye on the right of the picture is lower); she looks straight into the lens with her eyes turned back toward the camera. She is wearing a mustard cardigan over a white top. Expression: neutral, lips closed with faint smile. Pose: one hand raised to touch the hair at the left of the picture, other arm extended toward camera holding phone. Framing: selfie half body, head upper-centre, arm at lower right, square frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a seaside promenade with railings and grey sea behind. Lighting: natural bright hazy daylight, as it really falls in that place. Skin, as in the reference photo: fair natural skin with fine lines and pores, faint under-eye shadows, light matte finish, light makeup with pink lips; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo.</p></details>
+  </section>
+  <section id="set-root-268">
+    <h2>Reference root_268</h2>
+    <div class="meta">woman · 52 · new setting: a busy cafe table with mugs, other customers blurred behind; wearing a grey hoodie</div>
+    <div class="grid">
+      <figure>
+        <img src="images/root-268%20-%20reference.png" width="384" height="224" alt="Reference root_268" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-268%20-%20skeleton.png" width="768" height="448" alt="Reference root_268 skeleton" loading="lazy">
+        <figcaption><span class="step">2</span> Skeleton (head + shoulders)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-268%20-%20generated.png" width="384" height="224" alt="Generated for reference root_268" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;224 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-268%20-%20generated%20full.jpg" width="1344" height="784" alt="Generated for reference root_268, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/root-268%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+    <details><summary>Prompt</summary><p>A candid amateur snapshot taken by a friend with a phone held at eye level, not a selfie; the subject&#x27;s arms hang relaxed and are out of frame, no hands visible: a head-and-shoulders portrait of one 52-year-old woman with fair skin, a plus-size, heavy-set build with a soft double chin, a wide full face and broad rounded shoulders, not slimmed, wide full face, thick lowered brows, broader nose, thin lips, full cheeks, grey-blue eyes, long straight silver-brown hair with side part. Head angle: Her face is turned straight to the camera; her head is upright and level, not tilted; she looks straight into the lens. She is wearing a grey hoodie, no glasses. Expression: soft closed-mouth smile. Framing: head-and-shoulders, face centred, crown near top edge, wide landscape frame; the whole head, including the top of the hair, is inside the frame with clear space above it, not a tight close-up. Background: a busy cafe table with mugs, other customers blurred behind. Lighting: natural warm indoor cafe light, as it really falls in that place. Skin, as in the reference photo: visible pores and lines, matte, light makeup; natural and real, as the light falls on it. Camera: smartphone photo, natural colour. Image 1 is only a black-background pose skeleton: match its head position, head tilt, face direction, shoulder line, any arm and hand positions, and the camera framing closely. Do not draw any lines, dots or skeleton in the photo. Real, unretouched skin with natural fine pores and slightly uneven tone, natural asymmetry, a few stray flyaway hairs. Not airbrushed, not waxy or plastic, not a studio or stock photo. Clean, crisp digital phone photo with natural colours and good contrast; no film grain, no noise, no film look. An ordinary, average-looking person, not a model or influencer: plain everyday features with natural irregularities - slightly uneven skin tone, visible pores, faint under-eye shadows, a few small marks, mild asymmetry in the eyes, brows and smile, real-life hair with some frizz. Not beautified, not glamorous, not idealised, no contouring; skin no smoother or lighter than in the reference photo. Age-appropriate skin: crow&#x27;s feet, smile lines, some loosening at the jaw and neck.</p></details>
+  </section>
+</main>
+</body>
+</html>

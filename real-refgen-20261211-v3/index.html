@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real references - new people on real backgrounds (v3)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #111418; color: #e6e8eb; padding: 2rem; }
+  header { max-width: 1400px; margin: 0 auto 1.5rem; }
+  h1 { font-size: 1.6rem; font-weight: 650; }
+  header p { color: #9aa3ad; margin-top: .35rem; font-size: .95rem; max-width: 70rem; line-height: 1.45; }
+  nav { max-width: 1400px; margin: 0 auto 2rem; display: flex; gap: .4rem; flex-wrap: wrap; }
+  nav a { color: #cfe3ff; background: #1c2128; border: 1px solid #2d333b; border-radius: 6px; padding: .25rem .7rem; text-decoration: none; font-size: .9rem; }
+  nav a:hover { background: #2d333b; }
+  main { max-width: 1400px; margin: 0 auto; }
+  section { margin-bottom: 2.5rem; scroll-margin-top: 1rem; }
+  h2 { font-size: 1.1rem; font-weight: 600; color: #adbac7; margin-bottom: .3rem; }
+  .meta { color: #768390; font-size: .85rem; margin-bottom: .8rem; border-bottom: 1px solid #2d333b; padding-bottom: .5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+  figure { background: #1c2128; border: 1px solid #2d333b; border-radius: 10px; overflow: hidden; }
+  figure img { display: block; width: 100%; height: auto; background: #0d1117; }
+  figcaption { padding: .55rem .8rem; font-size: .85rem; color: #9aa3ad; display: flex; align-items: center; gap: .5rem; }
+  figcaption a { color: #9aa3ad; margin-left: auto; font-size: .8rem; }
+  .step { display: inline-flex; align-items: center; justify-content: center; width: 1.3rem; height: 1.3rem; border-radius: 50%; background: #316dca; color: #fff; font-size: .75rem; font-weight: 700; flex: none; }
+  details { margin-top: .6rem; color: #768390; font-size: .8rem; }
+  details summary { cursor: pointer; }
+  details p { margin-top: .4rem; line-height: 1.45; color: #9aa3ad; }
+  @media (max-width: 600px) { body { padding: 1rem; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Real references &rarr; new people on real backgrounds (v3)</h1>
+  <p>Each set: reference photo &rarr; a new synthetic person &rarr; that person in a real amateur background, at the reference's own size &rarr; the same image at full size. The new person is drawn from a written description of the reference's type (age, complexion, build, hair) with a deliberately different, ordinary face; the reference photo is not given to the model at that step. The final image takes pose, framing, eye colour and skin texture from the reference, face, hair and clothes from the new person, and place and light from a real snapshot with nobody in it. Every set uses a different background. No beautification: ordinary faces, no makeup, skin with pores, lines and uneven tone. Each result is checked for face likeness to its reference, pose and framing, skin texture, and that no two new people look alike. Seedream 5.0 Pro. Version 2: friendly, approachable expressions; each person stands in a close view of her background and is lit by it; every result is softened until it is no sharper than its own reference. Version 3: one more step at the end, Krea K3 Edit, takes each finished picture again as an ordinary amateur phone photo (flatter, plainer light) while keeping the same woman, pose and place.
+  52 sets. All generated people are AI-generated.</p>
+</header>
+<nav><a href="#set-1-1">1-1</a> <a href="#set-1-3">1-3</a> <a href="#set-1-5">1-5</a> <a href="#set-1-9">1-9</a> <a href="#set-1-14">1-14</a> <a href="#set-1-18">1-18</a> <a href="#set-1-33">1-33</a> <a href="#set-1-34">1-34</a> <a href="#set-1-47">1-47</a> <a href="#set-1-66">1-66</a> <a href="#set-1-71">1-71</a> <a href="#set-1-87">1-87</a> <a href="#set-1-124">1-124</a> <a href="#set-1-140">1-140</a> <a href="#set-1-222">1-222</a> <a href="#set-2-9">2-9</a> <a href="#set-2-24">2-24</a> <a href="#set-2-33">2-33</a> <a href="#set-2-42">2-42</a> <a href="#set-2-70">2-70</a> <a href="#set-2-73">2-73</a> <a href="#set-2-96">2-96</a> <a href="#set-2-99">2-99</a> <a href="#set-2-104">2-104</a> <a href="#set-2-135">2-135</a> <a href="#set-2-162">2-162</a> <a href="#set-2-164">2-164</a> <a href="#set-2-166">2-166</a> <a href="#set-2-175">2-175</a> <a href="#set-2-183">2-183</a> <a href="#set-2-191">2-191</a> <a href="#set-2-192">2-192</a> <a href="#set-2-198">2-198</a> <a href="#set-3-1">3-1</a> <a href="#set-3-10">3-10</a> <a href="#set-3-15">3-15</a> <a href="#set-3-18">3-18</a> <a href="#set-3-67">3-67</a> <a href="#set-3-88">3-88</a> <a href="#set-3-94">3-94</a> <a href="#set-3-109">3-109</a> <a href="#set-3-163">3-163</a> <a href="#set-3-177">3-177</a> <a href="#set-3-179">3-179</a> <a href="#set-3-200">3-200</a> <a href="#set-3-204">3-204</a> <a href="#set-3-230">3-230</a> <a href="#set-3-232">3-232</a> <a href="#set-3-235">3-235</a> <a href="#set-3-244">3-244</a> <a href="#set-root-268">root-268</a> <a href="#set-root-345">root-345</a></nav>
+<main>
+  <section id="set-1-1">
+    <h2>Reference 1-1</h2>
+    <div class="meta">30s · face likeness to the reference 0.00 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-1%20-%20reference.png" width="384" height="384" alt="Reference 1-1" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-1%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-1" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-1%20-%20generated.png" width="384" height="384" alt="Generated for reference 1-1" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-1%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-1, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-1%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-3">
+    <h2>Reference 1-3</h2>
+    <div class="meta">30s · face likeness to the reference 0.06 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-3%20-%20reference.png" width="256" height="256" alt="Reference 1-3" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-3%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-3" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-3%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-3" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-3%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-3, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-3%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-5">
+    <h2>Reference 1-5</h2>
+    <div class="meta">40s · face likeness to the reference 0.02 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-5%20-%20reference.png" width="256" height="256" alt="Reference 1-5" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-5%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-5" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-5%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-5" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-5%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-5, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-5%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-9">
+    <h2>Reference 1-9</h2>
+    <div class="meta">20s · face likeness to the reference 0.09 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-9%20-%20reference.png" width="256" height="256" alt="Reference 1-9" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-9%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-9" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-9%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-9" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-9%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-9, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-9%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-14">
+    <h2>Reference 1-14</h2>
+    <div class="meta">40s · face likeness to the reference 0.18 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-14%20-%20reference.png" width="256" height="256" alt="Reference 1-14" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-14%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-14" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-14%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-14" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-14%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-14, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-14%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-18">
+    <h2>Reference 1-18</h2>
+    <div class="meta">30s · face likeness to the reference 0.06 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-18%20-%20reference.png" width="256" height="256" alt="Reference 1-18" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-18%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-18" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-18%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-18" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-18%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-18, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-18%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-33">
+    <h2>Reference 1-33</h2>
+    <div class="meta">30s · face likeness to the reference 0.08 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-33%20-%20reference.png" width="256" height="256" alt="Reference 1-33" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-33%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-33" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-33%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-33" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-33%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-33, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-33%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-34">
+    <h2>Reference 1-34</h2>
+    <div class="meta">30s · face likeness to the reference 0.15 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-34%20-%20reference.png" width="256" height="256" alt="Reference 1-34" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-34%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-34" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-34%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-34" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-34%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-34, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-34%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-47">
+    <h2>Reference 1-47</h2>
+    <div class="meta">40s · face likeness to the reference 0.08 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-47%20-%20reference.png" width="256" height="256" alt="Reference 1-47" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-47%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-47" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-47%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-47" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-47%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-47, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-47%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-66">
+    <h2>Reference 1-66</h2>
+    <div class="meta">40s · face likeness to the reference 0.09 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-66%20-%20reference.png" width="256" height="256" alt="Reference 1-66" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-66%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-66" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-66%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-66" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-66%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-66, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-66%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-71">
+    <h2>Reference 1-71</h2>
+    <div class="meta">40s · face likeness to the reference 0.04 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-71%20-%20reference.png" width="256" height="256" alt="Reference 1-71" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-71%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-71" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-71%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-71" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-71%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-71, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-71%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-87">
+    <h2>Reference 1-87</h2>
+    <div class="meta">30s · face likeness to the reference -0.02 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-87%20-%20reference.png" width="256" height="256" alt="Reference 1-87" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-87%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-87" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-87%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-87" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-87%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-87, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-87%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-124">
+    <h2>Reference 1-124</h2>
+    <div class="meta">40s · face likeness to the reference 0.20 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-124%20-%20reference.png" width="256" height="256" alt="Reference 1-124" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-124%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-124" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-124%20-%20generated.png" width="256" height="256" alt="Generated for reference 1-124" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-124%20-%20generated%20full.jpg" width="926" height="926" alt="Generated for reference 1-124, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-124%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-140">
+    <h2>Reference 1-140</h2>
+    <div class="meta">40s · face likeness to the reference -0.01 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-140%20-%20reference.png" width="128" height="128" alt="Reference 1-140" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-140%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-140" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-140%20-%20generated.png" width="128" height="128" alt="Generated for reference 1-140" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-140%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-140, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-140%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-1-222">
+    <h2>Reference 1-222</h2>
+    <div class="meta">30s · face likeness to the reference 0.26 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/1-222%20-%20reference.png" width="128" height="128" alt="Reference 1-222" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-222%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 1-222" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-222%20-%20generated.png" width="128" height="128" alt="Generated for reference 1-222" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/1-222%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 1-222, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/1-222%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-9">
+    <h2>Reference 2-9</h2>
+    <div class="meta">30s · face likeness to the reference 0.01 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-9%20-%20reference.png" width="256" height="256" alt="Reference 2-9" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-9%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-9" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-9%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-9" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-9%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-9, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-9%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-24">
+    <h2>Reference 2-24</h2>
+    <div class="meta">40s · face likeness to the reference 0.15 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-24%20-%20reference.png" width="256" height="256" alt="Reference 2-24" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-24%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-24" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-24%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-24" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-24%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-24, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-24%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-33">
+    <h2>Reference 2-33</h2>
+    <div class="meta">40s · face likeness to the reference 0.25 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-33%20-%20reference.png" width="256" height="256" alt="Reference 2-33" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-33%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-33" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-33%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-33" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-33%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-33, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-33%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-42">
+    <h2>Reference 2-42</h2>
+    <div class="meta">40s · face likeness to the reference 0.14 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-42%20-%20reference.png" width="256" height="256" alt="Reference 2-42" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-42%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-42" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-42%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-42" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-42%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-42, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-42%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-70">
+    <h2>Reference 2-70</h2>
+    <div class="meta">30s · face likeness to the reference 0.17 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-70%20-%20reference.png" width="256" height="256" alt="Reference 2-70" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-70%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-70" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-70%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-70" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-70%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-70, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-70%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-73">
+    <h2>Reference 2-73</h2>
+    <div class="meta">40s · face likeness to the reference 0.13 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-73%20-%20reference.png" width="256" height="256" alt="Reference 2-73" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-73%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-73" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-73%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-73" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-73%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-73, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-73%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-96">
+    <h2>Reference 2-96</h2>
+    <div class="meta">20s · face likeness to the reference 0.33 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-96%20-%20reference.png" width="256" height="256" alt="Reference 2-96" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-96%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-96" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-96%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-96" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-96%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-96, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-96%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-99">
+    <h2>Reference 2-99</h2>
+    <div class="meta">30s · face likeness to the reference 0.02 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-99%20-%20reference.png" width="256" height="256" alt="Reference 2-99" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-99%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-99" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-99%20-%20generated.png" width="256" height="256" alt="Generated for reference 2-99" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 256&times;256 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-99%20-%20generated%20full.jpg" width="854" height="854" alt="Generated for reference 2-99, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-99%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-104">
+    <h2>Reference 2-104</h2>
+    <div class="meta">20s · face likeness to the reference 0.01 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-104%20-%20reference.png" width="128" height="128" alt="Reference 2-104" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-104%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-104" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-104%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-104" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-104%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-104, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-104%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-135">
+    <h2>Reference 2-135</h2>
+    <div class="meta">30s · face likeness to the reference 0.08 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-135%20-%20reference.png" width="384" height="384" alt="Reference 2-135" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-135%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-135" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-135%20-%20generated.png" width="384" height="384" alt="Generated for reference 2-135" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-135%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-135, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-135%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-162">
+    <h2>Reference 2-162</h2>
+    <div class="meta">20s · face likeness to the reference 0.12 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-162%20-%20reference.png" width="128" height="128" alt="Reference 2-162" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-162%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-162" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-162%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-162" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-162%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-162, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-162%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-164">
+    <h2>Reference 2-164</h2>
+    <div class="meta">30s · face likeness to the reference 0.08 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-164%20-%20reference.png" width="128" height="128" alt="Reference 2-164" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-164%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-164" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-164%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-164" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-164%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-164, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-164%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-166">
+    <h2>Reference 2-166</h2>
+    <div class="meta">30s · face likeness to the reference 0.06 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-166%20-%20reference.png" width="128" height="128" alt="Reference 2-166" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-166%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-166" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-166%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-166" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-166%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-166, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-166%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-175">
+    <h2>Reference 2-175</h2>
+    <div class="meta">30s · face likeness to the reference 0.09 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-175%20-%20reference.png" width="128" height="128" alt="Reference 2-175" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-175%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-175" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-175%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-175" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-175%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-175, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-175%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-183">
+    <h2>Reference 2-183</h2>
+    <div class="meta">40s · face likeness to the reference -0.06 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-183%20-%20reference.png" width="128" height="128" alt="Reference 2-183" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-183%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-183" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-183%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-183" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-183%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-183, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-183%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-191">
+    <h2>Reference 2-191</h2>
+    <div class="meta">30s · face likeness to the reference 0.21 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-191%20-%20reference.png" width="128" height="128" alt="Reference 2-191" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-191%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-191" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-191%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-191" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-191%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-191, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-191%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-192">
+    <h2>Reference 2-192</h2>
+    <div class="meta">30s · face likeness to the reference 0.19 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-192%20-%20reference.png" width="128" height="128" alt="Reference 2-192" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-192%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-192" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-192%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-192" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-192%20-%20generated%20full.jpg" width="969" height="969" alt="Generated for reference 2-192, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-192%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-2-198">
+    <h2>Reference 2-198</h2>
+    <div class="meta">30s · face likeness to the reference 0.04 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/2-198%20-%20reference.png" width="128" height="128" alt="Reference 2-198" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-198%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 2-198" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-198%20-%20generated.png" width="128" height="128" alt="Generated for reference 2-198" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 128&times;128 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/2-198%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 2-198, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/2-198%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-1">
+    <h2>Reference 3-1</h2>
+    <div class="meta">40s · face likeness to the reference 0.11 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-1%20-%20reference.png" width="384" height="384" alt="Reference 3-1" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-1%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-1" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-1%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-1" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-1%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-1, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-1%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-10">
+    <h2>Reference 3-10</h2>
+    <div class="meta">40s · face likeness to the reference 0.17 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-10%20-%20reference.png" width="384" height="384" alt="Reference 3-10" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-10%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-10" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-10%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-10" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-10%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-10, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-10%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-15">
+    <h2>Reference 3-15</h2>
+    <div class="meta">40s · face likeness to the reference 0.12 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-15%20-%20reference.png" width="384" height="384" alt="Reference 3-15" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-15%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-15" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-15%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-15" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-15%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-15, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-15%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-18">
+    <h2>Reference 3-18</h2>
+    <div class="meta">60s · face likeness to the reference 0.27 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-18%20-%20reference.png" width="384" height="384" alt="Reference 3-18" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-18%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-18" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-18%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-18" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-18%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-18, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-18%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-67">
+    <h2>Reference 3-67</h2>
+    <div class="meta">50s · face likeness to the reference 0.07 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-67%20-%20reference.png" width="384" height="384" alt="Reference 3-67" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-67%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-67" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-67%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-67" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-67%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-67, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-67%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-88">
+    <h2>Reference 3-88</h2>
+    <div class="meta">20s · face likeness to the reference 0.12 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-88%20-%20reference.png" width="384" height="384" alt="Reference 3-88" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-88%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-88" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-88%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-88" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-88%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-88, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-88%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-94">
+    <h2>Reference 3-94</h2>
+    <div class="meta">40s · face likeness to the reference 0.24 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-94%20-%20reference.png" width="384" height="384" alt="Reference 3-94" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-94%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-94" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-94%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-94" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-94%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-94, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-94%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-109">
+    <h2>Reference 3-109</h2>
+    <div class="meta">50s · face likeness to the reference 0.27 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-109%20-%20reference.png" width="384" height="384" alt="Reference 3-109" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-109%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-109" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-109%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-109" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-109%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-109, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-109%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-163">
+    <h2>Reference 3-163</h2>
+    <div class="meta">40s · face likeness to the reference 0.05 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-163%20-%20reference.png" width="384" height="384" alt="Reference 3-163" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-163%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-163" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-163%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-163" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-163%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-163, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-163%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-177">
+    <h2>Reference 3-177</h2>
+    <div class="meta">40s · face likeness to the reference 0.02 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-177%20-%20reference.png" width="384" height="384" alt="Reference 3-177" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-177%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-177" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-177%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-177" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-177%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-177, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-177%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-179">
+    <h2>Reference 3-179</h2>
+    <div class="meta">40s · face likeness to the reference 0.26 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-179%20-%20reference.png" width="384" height="384" alt="Reference 3-179" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-179%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-179" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-179%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-179" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-179%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-179, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-179%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-200">
+    <h2>Reference 3-200</h2>
+    <div class="meta">30s · face likeness to the reference 0.08 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-200%20-%20reference.png" width="384" height="384" alt="Reference 3-200" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-200%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-200" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-200%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-200" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-200%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-200, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-200%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-204">
+    <h2>Reference 3-204</h2>
+    <div class="meta">40s · face likeness to the reference 0.12 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-204%20-%20reference.png" width="384" height="384" alt="Reference 3-204" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-204%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-204" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-204%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-204" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-204%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-204, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-204%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-230">
+    <h2>Reference 3-230</h2>
+    <div class="meta">40s · face likeness to the reference 0.21 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-230%20-%20reference.png" width="384" height="384" alt="Reference 3-230" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-230%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-230" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-230%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-230" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-230%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-230, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-230%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-232">
+    <h2>Reference 3-232</h2>
+    <div class="meta">40s · face likeness to the reference 0.07 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-232%20-%20reference.png" width="384" height="384" alt="Reference 3-232" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-232%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-232" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-232%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-232" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-232%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-232, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-232%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-235">
+    <h2>Reference 3-235</h2>
+    <div class="meta">40s · face likeness to the reference 0.18 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-235%20-%20reference.png" width="384" height="384" alt="Reference 3-235" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-235%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-235" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-235%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-235" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-235%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-235, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-235%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-3-244">
+    <h2>Reference 3-244</h2>
+    <div class="meta">50s · face likeness to the reference 0.19 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/3-244%20-%20reference.png" width="384" height="384" alt="Reference 3-244" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-244%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference 3-244" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-244%20-%20generated.png" width="384" height="384" alt="Generated for reference 3-244" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;384 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/3-244%20-%20generated%20full.jpg" width="1024" height="1024" alt="Generated for reference 3-244, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/3-244%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-root-268">
+    <h2>Reference root-268</h2>
+    <div class="meta">50s · face likeness to the reference 0.14 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/root-268%20-%20reference.png" width="384" height="224" alt="Reference root-268" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-268%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference root-268" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-268%20-%20generated.png" width="384" height="224" alt="Generated for reference root-268" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;224 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-268%20-%20generated%20full.jpg" width="1234" height="720" alt="Generated for reference root-268, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/root-268%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="set-root-345">
+    <h2>Reference root-345</h2>
+    <div class="meta">40s · face likeness to the reference 0.11 (0.45 or more would mean the same person)</div>
+    <div class="grid">
+      <figure>
+        <img src="images/root-345%20-%20reference.png" width="384" height="224" alt="Reference root-345" loading="lazy">
+        <figcaption><span class="step">1</span> Reference</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-345%20-%20new%20person.jpg" width="768" height="768" alt="New person for reference root-345" loading="lazy">
+        <figcaption><span class="step">2</span> New person (from a text description only)</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-345%20-%20generated.png" width="384" height="224" alt="Generated for reference root-345" loading="lazy">
+        <figcaption><span class="step">3</span> Generated, 384&times;224 matched</figcaption>
+      </figure>
+      <figure>
+        <img src="images/root-345%20-%20generated%20full.jpg" width="1234" height="720" alt="Generated for reference root-345, full size" loading="lazy">
+        <figcaption><span class="step">4</span> Generated, full size <a href="images/root-345%20-%20generated%20full.jpg" target="_blank" rel="noopener">open</a></figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>
